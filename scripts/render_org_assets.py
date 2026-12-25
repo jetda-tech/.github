@@ -3,13 +3,13 @@
 
 from __future__ import annotations
 
-import base64
+import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
-EMBLEM_PNG = ASSETS / "emblem.png"
+EMBLEM_SVG = ASSETS / "emblem.svg"
 
 FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
 FONT_MONO = "'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
@@ -127,11 +127,17 @@ def pill_row(
     return "\n    ".join(out)
 
 
-def encode_emblem_uri() -> str:
-    return "data:image/png;base64," + base64.b64encode(EMBLEM_PNG.read_bytes()).decode("ascii")
+def load_emblem_inner() -> str:
+    raw = EMBLEM_SVG.read_text(encoding="utf-8")
+    # Strip outer <svg ...> and </svg> and <title>...</title> so it nests cleanly as pure vector
+    raw = re.sub(r"<title>.*?</title>", "", raw, flags=re.S)
+    m = re.search(r"<svg[^>]*>(.*)</svg>", raw, flags=re.S)
+    if not m:
+        raise ValueError("Invalid emblem.svg")
+    return m.group(1).strip()
 
 
-def render_org_hero(mode: str, emblem_uri: str) -> str:
+def render_org_hero(mode: str, emblem_inner: str) -> str:
     t = THEMES[mode]
     grid_op = "0.07" if mode == "dark" else "0.06"
     aura_op = "0.22" if mode == "dark" else "0.09"
@@ -214,7 +220,9 @@ def render_org_hero(mode: str, emblem_uri: str) -> str:
       </g>
       <circle cx="744" cy="126" r="82" fill="none" stroke="url(#ringGrad)" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="24 12"/>
       <circle cx="744" cy="126" r="76" fill="#FFFFFF" stroke="url(#ringGrad)" stroke-width="2.2"/>
-      <image href="{emblem_uri}" x="670" y="52" width="148" height="148" clip-path="url(#emblemClip)" preserveAspectRatio="xMidYMid slice"/>
+      <svg x="676" y="58" width="136" height="136" viewBox="124.5 64.0 2661.0 2661.0" fill="#0c55af">
+        {emblem_inner}
+      </svg>
     </g>
 
     <rect x="2" y="2" width="876" height="248" rx="18" fill="none" stroke="{t["border"]}" stroke-width="1.2"/>
@@ -320,11 +328,11 @@ def render_org_roadmap(mode: str) -> str:
 
 def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
-    emblem_uri = encode_emblem_uri()
+    emblem_inner = load_emblem_inner()
     for mode in ("dark", "light"):
-        (ASSETS / f"org-hero-{mode}.svg").write_text(render_org_hero(mode, emblem_uri), encoding="utf-8")
+        (ASSETS / f"org-hero-{mode}.svg").write_text(render_org_hero(mode, emblem_inner), encoding="utf-8")
         (ASSETS / f"org-roadmap-{mode}.svg").write_text(render_org_roadmap(mode), encoding="utf-8")
-    print("Rendered jetda-tech org profile assets (dark & light).")
+    print("Rendered pure-vector jetda-tech org profile assets (dark & light).")
 
 
 if __name__ == "__main__":

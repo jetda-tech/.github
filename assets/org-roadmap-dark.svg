@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="254" viewBox="0 0 880 254" role="img" aria-label="Jetda Tech Open-Source Infrastructure Roadmap">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F192E"/>
+      <stop offset="100%" stop-color="#13203B"/>
+    </linearGradient>
+    <linearGradient id="barL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4E9BFF"/>
+      <stop offset="100%" stop-color="#7CAEFF"/>
+    </linearGradient>
+    <linearGradient id="barR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7CAEFF"/>
+      <stop offset="100%" stop-color="#F29B4B"/>
+    </linearGradient>
+    <clipPath id="clipL"><rect x="2" y="26" width="429" height="174" rx="16"/></clipPath>
+    <clipPath id="clipR"><rect x="449" y="26" width="429" height="174" rx="16"/></clipPath>
+    <linearGradient id="topSpec" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-2%" y="-4%" width="104%" height="114%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+
+  </defs>
+
+  <text x="2" y="15" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#90A7CE">OPEN-SOURCE INITIATIVES · CLEAN-ROOM PUBLIC RELEASE TRACK</text>
+
+  <!-- LEFT CARD: ALKAID -->
+  <g filter="url(#cardShadow)">
+    <g clip-path="url(#clipL)">
+      <rect x="2" y="26" width="429" height="174" fill="url(#cbg)"/>
+      
+    </g>
+    <rect x="2" y="26" width="429" height="174" rx="16" fill="none" stroke="#243A66" stroke-width="1.2"/>
+    <line x1="18" y1="27" x2="414" y2="27" stroke="url(#topSpec)" stroke-width="1"/>
+    <rect x="22" y="26" width="88" height="3" rx="1.5" fill="url(#barL)"/>
+
+    <text x="22" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="800" fill="#F3F7FF">Alkaid</text>
+    <text x="93" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#90A7CE">· 摇光底座</text>
+    <rect x="285" y="42" width="128" height="22" rx="11" fill="#2B2118" stroke="#B87333" stroke-width="1"/>
+    <text x="349" y="56.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="0.4" fill="#FFD2A3">PREPARING RELEASE</text>
+
+    <text x="22" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.4" fill="#C4D4EE">Business-agnostic L1 PaaS kernel &amp; AIOS execution control plane</text>
+    <rect x="22.0" y="102" width="126.0" height="46" rx="8" fill="#172748" stroke="#1D3056" stroke-width="1"/><text x="85.0" y="123" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" style="font-variant-numeric:tabular-nums" fill="#F3F7FF">41 Modules</text><text x="85.0" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#90A7CE">Zero Cyclic Deps</text>
+    <rect x="156.0" y="102" width="126.0" height="46" rx="8" fill="#172748" stroke="#1D3056" stroke-width="1"/><text x="219.0" y="123" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" style="font-variant-numeric:tabular-nums" fill="#F3F7FF">JDK 25</text><text x="219.0" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#90A7CE">Spring Boot 4.2</text>
+    <rect x="290.0" y="102" width="126.0" height="46" rx="8" fill="#172748" stroke="#1D3056" stroke-width="1"/><text x="353.0" y="123" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" style="font-variant-numeric:tabular-nums" fill="#F3F7FF">SPI · Outbox</text><text x="353.0" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#90A7CE">ArchUnit Gated</text>
+    <rect x="22" y="162" width="92.6" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="68.3" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">io.alkaid:* L1</text>
+    <rect x="120.1" y="162" width="81.2" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="160.7" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">Modulith 2.2</text>
+    <rect x="206.8" y="162" width="69.9" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="241.8" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">Flowable 8</text>
+    <rect x="282.2" y="162" width="35.7" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="300.1" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">NATS</text>
+    <rect x="323.4" y="162" width="58.5" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="352.6" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">PgVector</text>
+  </g>
+
+  <!-- RIGHT CARD: ALKAID UI -->
+  <g filter="url(#cardShadow)">
+    <g clip-path="url(#clipR)">
+      <rect x="449" y="26" width="429" height="174" fill="url(#cbg)"/>
+      
+    </g>
+    <rect x="449" y="26" width="429" height="174" rx="16" fill="none" stroke="#243A66" stroke-width="1.2"/>
+    <line x1="466" y1="27" x2="862" y2="27" stroke="url(#topSpec)" stroke-width="1"/>
+    <rect x="469" y="26" width="88" height="3" rx="1.5" fill="url(#barR)"/>
+
+    <text x="469" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="800" fill="#F3F7FF">Alkaid UI</text>
+    <text x="566" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#90A7CE">· 摇光 UI</text>
+    <rect x="732" y="42" width="128" height="22" rx="11" fill="#2B2118" stroke="#B87333" stroke-width="1"/>
+    <text x="796" y="56.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="0.4" fill="#FFD2A3">PREPARING RELEASE</text>
+
+    <text x="469" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.4" fill="#C4D4EE">Pure white-label design system &amp; 4-axis Brand Adapter architecture</text>
+    <rect x="469.0" y="102" width="126.0" height="46" rx="8" fill="#172748" stroke="#1D3056" stroke-width="1"/><text x="532.0" y="123" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" style="font-variant-numeric:tabular-nums" fill="#F3F7FF">377 + 59</text><text x="532.0" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#90A7CE">Desktop &amp; Mobile</text>
+    <rect x="603.0" y="102" width="126.0" height="46" rx="8" fill="#172748" stroke="#1D3056" stroke-width="1"/><text x="666.0" y="123" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" style="font-variant-numeric:tabular-nums" fill="#F3F7FF">4-Axis Core</text><text x="666.0" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#90A7CE">White-Label UI</text>
+    <rect x="737.0" y="102" width="126.0" height="46" rx="8" fill="#172748" stroke="#1D3056" stroke-width="1"/><text x="800.0" y="123" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" style="font-variant-numeric:tabular-nums" fill="#F3F7FF">APCA / AA</text><text x="800.0" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#90A7CE">MCP &amp; llms.txt</text>
+    <rect x="469" y="162" width="58.5" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="498.2" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">React 19</text>
+    <rect x="533.0" y="162" width="35.7" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="550.9" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">Vite</text>
+    <rect x="574.2" y="162" width="86.9" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="617.7" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">Brand Adapter</text>
+    <rect x="666.6" y="162" width="69.9" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="701.6" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">Chrome 102</text>
+    <rect x="742.0" y="162" width="58.5" height="22" rx="6" fill="#18284A" stroke="#2E4A80" stroke-width="1"/><text x="771.2" y="176.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="500" fill="#D6E5FF">60 Gates</text>
+  </g>
+
+  <!-- Bottom Governance Strip -->
+  <rect x="2" y="212" width="876" height="36" rx="10" fill="#0A1120" stroke="#1D3056" stroke-width="1"/>
+  <text x="440" y="234" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#C4D4EE">
+    <tspan fill="#4E9BFF" font-weight="700">PRINCIPLES</tspan>
+    <tspan fill="#90A7CE">  ·  </tspan>Zero Business Lock-In
+    <tspan fill="#90A7CE">  ·  </tspan>Physical Boundary &amp; Compatibility Gates
+    <tspan fill="#90A7CE">  ·  </tspan>Clean-Room Public Releases
+  </text>
+</svg>
